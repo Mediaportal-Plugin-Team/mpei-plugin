@@ -28,3 +28,15 @@ Extensions layouts (`myextensions2.xml`, `myextensions2info.xml`,
 The Extensions plugin for MediaPortal allows you to browse, install, update and uninstall plugin/skin extensions all from the GUI.
 
 Plugins can even create a GUI for their settings so users don't need to enter configuration to update popular settings.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (MPEIPlugin, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![MPEIPlugin – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![MPEIPlugin – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![MPEIPlugin – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![MPEIPlugin – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
