@@ -63,7 +63,7 @@ def build(config_path, output_path):
     entries_xml = "".join(xml_entry(entry) for entry in entries)
     # <Sections> ist Pflicht: ohne Wizard-Seiten schliesst der Installer nach "Ja"
     # ohne Fehlermeldung und kopiert nichts. Vorlage aus einem bewaehrten Paket.
-    sections_donor = pathlib.Path(r"C:\OpenCode\mp-tools\templates\sections.xml")
+    sections_donor = repo_root / "tools" / "sections.xml"
     if sections_donor.exists():
         sections_xml = sections_donor.read_text(encoding="utf-8").strip()
         # Vorlage kann den <Sections>-Rahmen mitbringen — hier nur den Inhalt einsetzen
@@ -72,7 +72,7 @@ def build(config_path, output_path):
         if sections_xml.endswith("</Sections>"):
             sections_xml = sections_xml[:-len("</Sections>")].strip()
     else:
-        sections_xml = "<Items />"
+        raise SystemExit("missing required sections template: %s" % sections_donor)
     version = config["version"]
     homepage = config["homepage"]
 

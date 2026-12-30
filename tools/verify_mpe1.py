@@ -31,6 +31,9 @@ def main():
             minor = dependency.findtext("./MinVersion/Minor")
             if (major, minor) != ("1", "39"):
                 errors.append("unexpected minimum version %s.%s" % (major, minor))
+        sections = root.findall(".//Sections/Items/SectionItem")
+        if not sections:
+            errors.append("no <Sections> items (installer wizard would be empty)")
         groups = root.findall(".//Groups/Items/GroupItem/Files/Items/FileItem")
         unique = root.findall(".//UniqueFileList/Items/FileItem")
         if not groups:
