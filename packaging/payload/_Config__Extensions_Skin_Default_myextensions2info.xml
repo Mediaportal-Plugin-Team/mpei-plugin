@@ -15,7 +15,7 @@
     <import>common.time.xml</import>
     <control>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>60</posX>
       <posY>27</posY>
       <label>#MPE.Selected.Name</label>
